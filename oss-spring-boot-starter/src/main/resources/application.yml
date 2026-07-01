@@ -1,0 +1,10 @@
+#aliyun:
+#  oss:
+#    region: cn-shanghai    # 根据你的地域修改
+#    access-key-id: xxx        # 建议用环境变量
+#    access-key-secret: xxx
+#    bucket-name: odk-template
+#    # 自定义域名（可选，如果绑定了 CDN 域名）
+#    custom-domain: https://cdn.yourdomain.com
+#    # 签名 URL 过期时间（秒）
+#    sign-url-expiration: 3600
